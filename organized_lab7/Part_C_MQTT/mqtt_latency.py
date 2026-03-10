@@ -15,7 +15,7 @@ def on_message(client, userdata, msg):
     latency_ms = (recv_time - send_time) / 1_000_000
     print(f"Received result! E2E Latency: {latency_ms:.2f}ms")
 
-client = mqtt.Client()
+client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
 client.on_message = on_message
 client.connect(BROKER, 1883, 60)
 client.subscribe(TOPIC_SUB)
