@@ -24,7 +24,7 @@ client.loop_start()
 print("Ready. Sending trigger message...")
 # Simulate a sensor trigger with a timestamp
 data = {"timestamp": time.time_ns(), "data": "dummy_frame"}
-client.publish(TOPIC_PUB, json.dumps(data))
+client.publish(TOPIC_SUB, json.dumps(data))
 
 # Keep alive for a bit to receive the response
 time.sleep(2)

@@ -6,4 +6,4 @@ python3 ../Part_A_Profiling/profile_audio.py
 
 echo -e "\n--- Running with Real-Time Priority (SCHED_RR 50) ---"
 echo "Note: This requires sudo/root permissions on Raspberry Pi."
-sudo chrt --rr 50 python3 ../Part_A_Profiling/profile_audio.py
+sudo chrt --rr 50 "$(which python3)" ../Part_A_Profiling/profile_audio.py
